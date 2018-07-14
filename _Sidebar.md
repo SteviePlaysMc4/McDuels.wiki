@@ -1,1 +1,1 @@
-* [BotPlayer](https://github.com/SteviePlaysMc4/McDules/wiki/bots#botplayer)
+* [BotPlayer](https://github.com/SteviePlaysMc4/McDules/wiki/Bots#botplayer)
