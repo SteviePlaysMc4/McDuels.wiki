@@ -1,1 +1,1 @@
-lk
+* [BotPlayer](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#botplayer)
