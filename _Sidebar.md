@@ -1,9 +1,9 @@
-****
+**Info**
 
 * [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [PlaceHolders](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
 
-**Info**
+
+**Systems**
 
 * [Betting System](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
 * [Elo System](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
