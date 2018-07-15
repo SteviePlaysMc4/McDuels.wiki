@@ -2,7 +2,7 @@
 
 * [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
 
-
+PvP Bots
 **Systems**
 
 * [Betting System](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
