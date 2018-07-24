@@ -1,38 +1,23 @@
-### **Quick navigation**
+### **Plugin Hooks**
 
-* [WorldEdit](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#information)                                          * [WorldEdit](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#information) 
-* [mcMMO](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#botplayer)
-* [Citizens](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#zombie)
-* [Skeleton](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#skeleton)
+McDuels is hooked into 14 different plugins allowing other plugins to run smooth and for additional features.
 
-### **Information**
+### **WorldEdit**
 Each entity will have One(1) specific player to kill. If this is done, the entity will find another target.
 
-### **BotPlayer**
+### **mcMMO**
 
 Permission: **mcduelsaddon.use.botplayer**
+### **mcMMO**
 
-A BotPlayer fights like a real player but the only thing is, its not a player. The BotPlayer will be given the same kit to all the other players when the game starts. If no kits are selected then the BotPlayer will use the Default kit which is given to them at the starting of the game if is enabled. BotPlayers also have special effects which can be given to them if they are wearing or holding a specific item with a certain lore or name. Keep in mind that BotPlayers are not players. BotPlayers will also have the ability to the following things.
+### **Citizens**
 
-- Wear the Strongest armor in inventory
-- Use the strongest weapon in inventory
-- Swap from Range to Melee and Back
-- Switch weapon when hand is empty
-- AutoEquip Armor
-- Shoot SnowBalls and Eggs, Arrows
-- Use GoldenApples, Strength Potions, Speed Potions, Splash Healing Potions and Soup
+### **CombatLogX**
 
-### **Zombie**
-
-Permission: **mcduelsaddon.use.botzombie**
-
-A Zombie is similar to a BotPlayer. The only difference is Zombie's come in a difference form and makes noise. If no kits are selected, Zombies will use the bare hands to fight. Zombie's will also have the ability to the following things.
-
-- Wear the Strongest armor in inventory
-- Use the strongest weapon in inventory
-- Switch weapon when hand is empty
-- AutoEquip Armor
-- Use GoldenApples, Strength Potions, Speed Potions, Splash Healing Potions and Soup
+### **CombatTagPlus**
+### **Essentials**
+### **mcMMO**
+### **mcMMO**
 
 ### **PigMan**
 
