@@ -1,8 +1,8 @@
 **Info**
-* [Home](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
+* [Home](https://github.com/SteviePlaysMc4/McDuels/wiki)
+* [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/Commands&Permissions)
 * [PvP Bots](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Database Management](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
+* [Database Management](https://github.com/SteviePlaysMc4/McDuels/wiki/Data)
 * [Configuration](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
 
 **Systems**
