@@ -16,12 +16,12 @@ Permission: **mcduelsaddon.use.botplayer**
 
 ### **CombatTagPlus**
 ### **Essentials**
-### **mcMMO**
-### **mcMMO**
-### **mcMMO**
-### **mcMMO**
-### **mcMMO**
-### **PigMan**
+### **PlaceHolderAPI**
+### **Vault**
+### **Factions**
+### **FactionsUUID**
+### **MVdWPlaceholderAPI**
+### **LeaderHeads**
 
 Permission: **mcduelsaddon.use.botpigman**
 
