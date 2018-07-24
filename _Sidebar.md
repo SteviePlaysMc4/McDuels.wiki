@@ -1,16 +1,16 @@
 **Info**
 * [Home](https://github.com/SteviePlaysMc4/McDuels/wiki)
-* [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/Commands&Permissions)
+* [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/Commands-And-Permissions)
 * [PvP Bots](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Database Management](https://github.com/SteviePlaysMc4/McDuels/wiki/Data)
-* [Configuration](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
+* [Database Management](https://github.com/SteviePlaysMc4/McDuels/wiki/Database-Management)
+* [Configuration](https://github.com/SteviePlaysMc4/McDuels/wiki/Configuration)
+* [Languages](https://github.com/SteviePlaysMc4/McDuels/wiki/Languages)
 
 **Systems**
 
-* [Betting System](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Elo System](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Party System](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Custom Language](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
+* [Betting System](https://github.com/SteviePlaysMc4/McDuels/wiki/Betting-System)
+* [Elo System](https://github.com/SteviePlaysMc4/McDuels/wiki/Elo-System)
+* [Party System](https://github.com/SteviePlaysMc4/McDuels/wiki/Party-System)
 
 **Setup**
 
