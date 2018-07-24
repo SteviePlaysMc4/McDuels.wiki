@@ -1,6 +1,6 @@
 ### **Quick navigation**
 
-* [WorldEdit](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#information) * [WorldEdit](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#information)  * [WorldEdit](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#information) 
+* [WorldEdit](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#information)                 1. * [WorldEdit](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#information) 
 * [mcMMO](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#botplayer)
 * [Citizens](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#zombie)
 * [Skeleton](https://github.com/SteviePlaysMc4/McDulesAddonBots/wiki/Entites#skeleton)
