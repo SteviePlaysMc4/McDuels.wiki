@@ -16,3 +16,9 @@
     <td class="tg-yw4l">Orange</td>
   </tr>
 </table>
+
+        | __Animals__ | __Sports__ | __Fruits__ |
+|-------------|------------|------------|
+| Cat         | Soccer     | Apple      |
+| Dog         | Basketball | Orange     |
+***/
