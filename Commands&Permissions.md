@@ -57,12 +57,12 @@
   <tr>
     <td class="tg-yw4l">/party create <party></td>
     <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Create a partye</td>
+    <td class="tg-yw4l">Create a party</td>
   </tr>
   <tr>
     <td class="tg-yw4l">/party invite <name></td>
     <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Invite a player to a party(Party limit is 4(It can be changed in the PartyManager file))</td>
+    <td class="tg-yw4l">Invite a player to a party</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Dog</td>
