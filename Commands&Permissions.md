@@ -1,24 +1,86 @@
 
+
+<> - Requires an argument
+[] - Optional 
 <table class="tg">
   <tr>
-    <th class="tg-yw4l"><b>Animals</b></th>
-    <th class="tg-yw4l"><b>Sports</b></th>
-    <th class="tg-yw4l"><b>Fruits</b></th>
+    <th class="tg-yw4l"><b>Command</b></th>
+    <th class="tg-yw4l"><b>Permission</b></th>
+    <th class="tg-yw4l"><b>Description</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">Cat</td>
-    <td class="tg-yw4l">Soccer</td>
-    <td class="tg-yw4l">Apple</td>
+    <td class="tg-yw4l">/duel</td>
+    <td class="tg-yw4l">none</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/duel fight <name> [Arena]</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Dog</td>
     <td class="tg-yw4l">Basketball</td>
-    <td class="tg-yw4l">Orange</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Display the Help Page</td>
   </tr>
 </table>
-
-        | __Animals__ | __Sports__ | __Fruits__ |
-|-------------|------------|------------|
-| Cat         | Soccer     | Apple      |
-| Dog         | Basketball | Orange     |
-***/
