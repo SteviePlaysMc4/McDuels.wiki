@@ -14,7 +14,7 @@
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">/duel fight <name> [Arena]</td>
+    <td class="tg-yw4l">/duel fight [name] {Arena}</td>
     <td class="tg-yw4l">duel.play</td>
     <td class="tg-yw4l">Duel a player</td>
   </tr>
@@ -34,7 +34,7 @@
     <td class="tg-yw4l">Leave a duel</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">/duel stats <name></td>
+    <td class="tg-yw4l">/duel stats [name] </td>
     <td class="tg-yw4l">duel.play</td>
     <td class="tg-yw4l">View a player Statistics</td>
   </tr>
@@ -54,12 +54,12 @@
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
-    <td class="tg-yw4l">/party create <party></td>
+    <td class="tg-yw4l">/party create [party]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Create a party</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">/party invite <name></td>
+    <td class="tg-yw4l">/party invite [name]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Invite a player to a party</td>
   </tr>
