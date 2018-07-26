@@ -1,7 +1,7 @@
 
-<> - Requires an argument
+[] - Requires an argument
 
-[] - Optional 
+{} - Optional 
 <table class="tg">
   <tr>
     <th class="tg-yw4l"><b>Command</b></th>
