@@ -21,7 +21,7 @@
 
 **Hooks**
 
-* [Plugin Hooks](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
+* [Plugin Hooks](https://github.com/SteviePlaysMc4/McDuels/wiki/Hooks)
 * [PlaceHolders](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
 
 **API**
