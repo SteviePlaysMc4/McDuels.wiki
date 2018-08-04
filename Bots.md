@@ -31,7 +31,7 @@ Potions
 - Strength
 
 ### **Zombie**
-Permission: Bot.Zombie
+Permission: **Bot.Zombie**
 
 A Zombie is similar to a BotPlayer. The only difference is Zombie's come in a difference form and makes noise. If no kits are selected, Zombies will use the bare hands to fight. Zombie's will also have the ability to the following things.
 
@@ -42,14 +42,14 @@ AutoEquip Armor
 Use GoldenApples, Strength Potions, Speed Potions, Splash Healing Potions and Soup
 
 ### **PigZombie**
-Permission: Bot.PigZombie
+Permission: **Bot.PigZombie**
 
 A Zombie Pigman uses a Gold Sword to kill players. Zombie Pigman's has quick reflexes. It moves faster than a NormalBot. It is resistance to fire. A Zombie PigMan can do the following thing.
 Strafe - Very Slow.
 
 ### **Skeleton**
 
-Permission: Bot.Skeleton
+Permission: **Bot.Skeleton**
 
 Skeleton only uses an enchant bow with infinity 1 which is given to them when the fight beings. Skeleton's will target a specific player with a single arrow. If another player gets to close to the Skeleton, It will shoot them with a knockback arrow. This arrow will also have the ability to the following things.
 
@@ -63,28 +63,13 @@ Sometimes a Skeleton will shoot a normal arrow if the player is idle or far away
 
 ### **Slime**
 
-Permission: Bot.Slime
+Permission: **Bot.Slime**
 
 Slime's will have the ability to jump to its target.
-### **MagmaCube**
-
-Permission: **mcduelsaddon.use.skeleton**
-
-Skeleton only uses an enchant bow with infinity 1 which is given to them when the fight beings. Skeleton's will target a specific player with a single arrow. If another player gets to close to the Skeleton, It will shoot them with a knockback arrow. This arrow will also have the ability to the following things.
-
-- KnockBack - is used when a player is very close to the Skeleton. 
-- Fire Effect - is used randomly
-- Weekness Effect - is used randomly
-- Poison Effect - is used randomly
-- Slowness Effect - is used randomly
-
-Sometimes a Skeleton will shoot a normal arrow if the player is idle or far away.
-A Skeleton will have infinity arrows which means that they will never run out of arrows.
-
 
 ### **Spider**
 
-Permission: Bot.Spider
+Permission: **Bot.Spider**
 
 Spider's are crawling entities which jumps to a player on hit.
 Sometimes a Skeleton will shoot a normal arrow if the player is idle or far away.
@@ -92,26 +77,26 @@ A Skeleton will have infinity arrows which means that they will never run out of
 
 ### **CaveSpider**
 
-Permission: Bot.CaveSpider
+Permission: **Bot.CaveSpider**
 
 CaveSpider's are similar to Spiders. The only difference is when a cave spider hits a player, its gives the player a poison effect.
 
 ### **Wolf**
 
-Permission: Bot.Wolf
+Permission: **Bot.Wolf**
 
 A wolf walks left to right when attacking their target. When a wolf hits a player, it jumps
 
 ### **IronGolem**
 
-Permission: Bot.IronGolem
+Permission: **Bot.IronGolem**
 
 IronGolem's swings it arms upon hit. IronGolem's is one of the strongest entities.
 
 
 ### **Witch**
 
-Permission: Bot.Witch
+Permission: **Bot.Witch**
 
 A witch only uses potions to PvP. Witches have unlimited potions which means they can use any potion effect to throw at a player. If another player comes to close to the witch, it will use a harming potion. The Witch has the ability to do the following things.
 Throw HarmingPotion
