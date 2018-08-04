@@ -1,5 +1,7 @@
 ### **Bots**
 
+Players will have the option to PvP against ten(10) different entities for either DuelBot1v1, DuelBot2v2 or DuelBot3v3.
+
 ### **BotPlayer**
 
 Permission: **bot.player**
