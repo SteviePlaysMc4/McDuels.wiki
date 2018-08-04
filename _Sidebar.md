@@ -14,15 +14,14 @@
 
 **Setup**
 
-* [Arena Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Kits Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Sign Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
-* [Scoreboard Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
+* [Arena Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Arena-Setup)
+* [Kits Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Kits-Setup)
+* [Sign Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Sign-Setup)
+* [Scoreboard Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/ScoreBoard-Setup)
 
 **Hooks**
 
 * [Plugin Hooks](https://github.com/SteviePlaysMc4/McDuels/wiki/Hooks)
-* [PlaceHolders](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
 
 **API**
 
