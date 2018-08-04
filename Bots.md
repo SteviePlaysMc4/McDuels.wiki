@@ -1,6 +1,9 @@
 ### **Bots**
 
-Players will have the option to PvP against ten(10) different entities for either DuelBot1v1, DuelBot2v2 or DuelBot3v3.
+Players will have the option to PvP against ten(10) different entities for either DuelBot1v1, DuelBot2v2 or DuelBot3v3. Supports from version 1.7.10 - 1.13. 
+
+
+Bots Requires a working version of Citizens 2
 
 ### **BotPlayer**
 
