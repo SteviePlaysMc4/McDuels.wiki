@@ -4,3 +4,4 @@ McDuels is a PvP based plugin which allow players to fight with the use of custo
 
 Please do not use PlugMan to reload McDuels. It is not supported and it will never be supported. Failure to do so will result in errors.
 
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/pic.jpg)
