@@ -5,6 +5,7 @@
 * [Database Management](https://github.com/SteviePlaysMc4/McDuels/wiki/Database-Management)
 * [Configuration](https://github.com/SteviePlaysMc4/McDuels/wiki/Configuration)
 * [Languages](https://github.com/SteviePlaysMc4/McDuels/wiki/Languages)
+* [Gamemodes](https://github.com/SteviePlaysMc4/McDuels/wiki/Gamemodes)
 
 **Systems**
 
