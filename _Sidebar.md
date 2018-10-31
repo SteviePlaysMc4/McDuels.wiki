@@ -18,6 +18,7 @@
 * [Kits Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Kits-Setup)
 * [Sign Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/Sign-Setup)
 * [Scoreboard Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/ScoreBoard-Setup)
+* [McDuelsItemsOnJoin Setup](https://github.com/SteviePlaysMc4/McDuels/wiki/McDuelsItemsOnJoin-Setup)
 
 **Hooks**
 
