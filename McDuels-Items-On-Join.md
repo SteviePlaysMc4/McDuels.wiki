@@ -1,6 +1,4 @@
-I added a feature for server owners to allow players to join 1v1,2v2,3v3, ffa, and duelbot games with the items in their inventory instead of using /Battle.
-
-McDuelsItemsOnJoin Allow's players to use items in their inventory instead of having to use commands to join this different gamemode. Any gamemode 
+McDuelsItemsOnJoin Allow's players to use items in their hotbar instead of having to use commands to join this different gamemode. Your hotbar can hold up to 9 items do therefore, You can have 9 different items you can use. For more information check out the items.yml under McDuelsItemsOnJoin.
 
 ![](https://github.com/SteviePlaysMc4/McDuels/blob/master/McDuelsItems.png)
 
