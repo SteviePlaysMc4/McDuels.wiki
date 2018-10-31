@@ -1,4 +1,4 @@
-ScoreBoard
+**ScoreBoard**
 
 Only use ScoreBoard when you haven't got any other scoreboard plugins. This scoreboard will only be shown when a player is not in a game
 
