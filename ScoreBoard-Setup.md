@@ -1,10 +1,13 @@
 **ScoreBoard**
 
-Only use ScoreBoard when you haven't got any other scoreboard plugins. This scoreboard will only be shown when a player is not in a game
+Additional to the scoreboards a player can have in game, This scoreboard here will only be shown when a player is not in game.
+Only use this scoreboard when you haven't got any other scoreboard plugin. Anywise errors may occur.
 
 ![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Scoreboard.png)
 
-The PlaceHolderAPI plugin can be used on this ScoreBoard as well. The scoreboard is disabled by default.
+The scoreboard is disabled by default. To enable this scoreboard, go to the config.yml under ScoreBoard and set Use to true. The lines, Title and Updating-Ticks can be changed there.
+
+The **PlaceHolderAPI** plugin can be used on this ScoreBoard as well. 
 
 ScoreBoard PlaceHolders
 - (blank)
