@@ -6,21 +6,14 @@ This is a list of arenas which can be created for the specific gamemodes
 
 Battle1v1<br/>
 Battle2v2<br/>
-Battle3v3
-
-PartyVsParty
-
-Duel1v1
-
-FFA
-
-DuelBot1v1
-
-DuelBot2v2
-
-DuelBot3v3
-
-Global(Supports all Types)
+Battle3v3<br/>
+PartyVsParty<br/>
+Duel1v1<br/>
+FFA<br/>
+DuelBot1v1<br/>
+DuelBot2v2<br/>
+DuelBot3v3<br/>
+Global(Supports all Types)<br/>
 
 [] - Requires an argument
 
