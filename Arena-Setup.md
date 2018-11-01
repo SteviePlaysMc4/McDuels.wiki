@@ -24,23 +24,27 @@ DuelBot3v3
 
 Global(Supports all Types)
 
+[] - Requires an argument
+
+{} - Optional
+
 **Steps in making an arena**
 
 Create arena:
 
-/arena create <ArenaName> <Type>
+/arena create [ArenaName] [Type]
 
 Set spawn 1:
 
-/arena setspawn <ArenaName> 1
+/arena setspawn [ArenaName] 1
 
 Set spawn 2:
 
-/arena setspawn <ArenaName> 2
+/arena setspawn [ArenaName] 2
 
 Set Spectate spawn
 
-/arena setspawn <ArenaName> Spectate
+/arena setspawn [ArenaName] Spectate
 
 Set End spawn
 
@@ -56,6 +60,6 @@ The endspawn is the location where the players would be teleported to after a ga
 
 3. Type //copy
 
-4. Now Type /Arena schematic <ArenaName>
+4. Now Type /Arena schematic [ArenaName]
 
 Once a schematic is found for the arena, After each game the map will be reset to the schematic which was saved.
