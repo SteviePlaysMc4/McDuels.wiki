@@ -22,36 +22,28 @@ Global(Supports all Types)<br/>
 
 **Steps in making an arena**
 
-Create arena:
-
+Create arena:<br/>
 /arena create [ArenaName] [Type]
 
-Set spawn 1:
-
+Set spawn 1:<br/>
 /arena setspawn [ArenaName] 1
 
-Set spawn 2:
-
+Set spawn 2:<br/>
 /arena setspawn [ArenaName] 2
 
-Set Spectate spawn
-
+Set Spectate spawn<br/>
 /arena setspawn [ArenaName] Spectate
 
-Set End spawn
-
+Set End spawn<br/>
 /arena setspawn end
 
 The endspawn is the location where the players would be teleported to after a game. 
 
 **How to save a Schematic**
 
-1. This requires WorldEdit
-
-2. Type //wand and Left click on the lower corner and right click on the top corner the arena.
-
-3. Type //copy
-
-4. Now Type /Arena schematic [ArenaName]
+1. This requires WorldEdit<br/>
+2. Type //wand and Left click on the lower corner and right click on the top corner the arena.<br/>
+3. Type //copy<br/>
+4. Now Type /Arena schematic [ArenaName]<br/>
 
 Once a schematic is found for the arena, After each game the map will be reset to the schematic which was saved.
