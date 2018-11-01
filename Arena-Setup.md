@@ -39,6 +39,10 @@ Set End spawn<br/>
 
 The endspawn is the location where the players would be teleported to after a game. 
 
+For FFA, more spawns may be required. Depends on the FFA max players set in the FFASettings file, this will determine the amount of spawns needed.(Default players need is 8 and 4 players is needed to start, Min players is 2 and Max players is 10)
+
+/arena setspawn [ArenaName] [SpawnNumber]
+
 **How to save a Schematic**
 
 1. This requires WorldEdit<br/>
