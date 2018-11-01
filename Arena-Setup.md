@@ -2,7 +2,7 @@ An arena is one of the first things which needs to be created before dueling. Wi
 
 This is a list of arenas which can be created for the specific gamemodes
 
-Arena Types:
+**Arena Types:**
 
 Battle1v1
 
@@ -27,6 +27,7 @@ Global(Supports all Types)
 [] - Requires an argument
 
 {} - Optional
+
 
 **Steps in making an arena**
 
