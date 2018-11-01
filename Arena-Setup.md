@@ -3,15 +3,25 @@ An arena is one of the first things which needs to be created before dueling. Wi
 This is a list of arenas which can be created for the specific gamemodes
 
 Arena Types:
+
 Battle1v1
+
 Battle2v2
+
 Battle3v3
+
 PartyVsParty
+
 Duel1v1
+
 FFA
+
 DuelBot1v1
+
 DuelBot2v2
+
 DuelBot3v3
+
 Global(Supports all Types)
 
 **Steps in making an arena**
@@ -19,23 +29,26 @@ Global(Supports all Types)
 Create arena:
 
 /arena create <ArenaName> <Type>
+
 Set spawn 1:
 
 /arena setspawn <ArenaName> 1
+
 Set spawn 2:
 
 /arena setspawn <ArenaName> 2
+
 Set Spectate spawn
 
 /arena setspawn <ArenaName> Spectate
 
 Set End spawn
+
 /arena setspawn end
 
 The endspawn is the location where the players would be teleported to after a game. 
 
-This Requires WorldEdit
-/arena schematic <ArenaName>
+**How to save a Schematic**
 
 1. This requires WorldEdit
 
@@ -43,6 +56,6 @@ This Requires WorldEdit
 
 3. Type //copy
 
-4. Now Type /Arena schematic <Arena>
+4. Now Type /Arena schematic <ArenaName>
 
 Once a schematic is found for the arena, After each game the map will be reset to the schematic which was saved.
