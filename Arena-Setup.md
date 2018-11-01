@@ -4,10 +4,8 @@ This is a list of arenas which can be created for the specific gamemodes
 
 **Arena Types:**
 
-Battle1v1
-
-Battle2v2
-
+Battle1v1<br/>
+Battle2v2<br/>
 Battle3v3
 
 PartyVsParty
