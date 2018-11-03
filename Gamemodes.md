@@ -1,5 +1,5 @@
 McDuels has 5 Gamemodes. Players would be able to battle against other players using these gamemodes. Each gamemode has something own unique features.
-
+ 
 ### Duel1v1<br/>
 **Requires 2 players**:
 
@@ -24,12 +24,10 @@ If a player Rounds or Lives
 **RulesGUI** - Allow/Disallow different items in a game.<br/>
 
 
-Command: /duel fight <Player> [Arena]
+### Battle1v1
 
-Battle1v1
+### Battle2v2
 
-Battle2v2
+### Battle3v3
 
-Battle3v3
-
-PartyVsParty
+### PartyVsParty
