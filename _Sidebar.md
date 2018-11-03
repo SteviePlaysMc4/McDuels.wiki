@@ -7,7 +7,7 @@
 * [Languages](https://github.com/SteviePlaysMc4/McDuels/wiki/Languages)
 * [Gamemodes](https://github.com/SteviePlaysMc4/McDuels/wiki/Gamemodes)
 * [Rewards](https://github.com/SteviePlaysMc4/McDuels/wiki/Rewards)
-
+* [Statistics](https://github.com/SteviePlaysMc4/McDuels/wiki/Statistics)
 **Systems**
 
 * [Betting System](https://github.com/SteviePlaysMc4/McDuels/wiki/Betting-System)
