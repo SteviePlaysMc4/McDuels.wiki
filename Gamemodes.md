@@ -1,17 +1,17 @@
 McDuels has 5 Gamemodes. Players would be able to battle against other players using these gamemodes. Each gamemode has something own unique features.
 
-Duel1v1</br>
+Duel1v1<br/>
 **Requires 2 players**:
 
 In a Duel1v1 game, Two(2) players will battle against each other. For this gamemode a player must send a duel request to another player with the command /duel fight <Player> [Arena]. If the opponent has /duel toggle on, then he/she would be able to receive requests. The other player will then have to use /duel accept to accept the request. 
 
 With this gamemode, the player who creates the game would have the option to set their own game settings for the game.
 
-Kits - Weather or not there kits should be used
-GiveBacks - If items should be given back after a game(If this is set to false then players inventory would be dropped on the ground)
-Bets - Bet for items,money or exp
-Rounds Or Lives - Rounds or Lives
-RulesGUI - Allow/Disallow different items in a game.
+Kits - Weather or not there kits should be used<br/>
+GiveBacks - If items should be given back after a game(If this is set to false then players inventory would be dropped on the ground)<br/>
+Bets - Bet for items,money or exp<br/>
+Rounds Or Lives - Rounds or Lives<br/>
+RulesGUI - Allow/Disallow different items in a game.<br/>
 
 
 Command: /duel fight <Player> [Arena]
