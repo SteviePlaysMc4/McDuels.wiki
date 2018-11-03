@@ -11,10 +11,10 @@ Rank2(Veteran) Commands:
 - /Party toggle
 
 Rank3(Leader) Commands:
-/Party promote
-/Party demote
-/Party rename
-/Party disband
-/Party changeleader
+- /Party promote
+- /Party demote
+- /Party rename
+- /Party disband
+- /Party changeleader
 
 The party size can be changed in the configuration file.(Default 5).
