@@ -13,11 +13,14 @@ With this gamemode, the player who creates the game would have the option to set
 
 **Bets** - Bet for items,money or exp<br/>
 
-**Rounds Or Lives** - Choose Rounds or Lives.<br/>
+**Rounds Or Lives** - Choose Rounds or Lives.
+
 **Rounds**<br/>
 If rounds is selected, players would have the option to choose between 1,3 and 5 rounds. The person who wins the most rounds win. After each round, players is teleported back to spawn and need to wait 5 seconds for the second round to begin. 
+
 **Lives**<br/>
-If a player Rounds or Lives<br/>
+If a player Rounds or Lives
+
 **RulesGUI** - Allow/Disallow different items in a game.<br/>
 
 
