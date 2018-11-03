@@ -7,10 +7,13 @@ In a Duel1v1 game, Two(2) players will battle against each other. For this gamem
 
 With this gamemode, the player who creates the game would have the option to set their own game settings for the game.
 
-**Kits** - Weather or not there kits should be used<br/>
-**GiveBacks** - If items should be given back after a game(If this is set to false then players inventory would be dropped on the ground)<br/>
+**Kits** - Weather or not there kits should be used
+
+**GiveBacks** - If items should be given back after a game(If this is set to false then players inventory would be dropped on the ground)
+
 **Bets** - Bet for items,money or exp<br/>
-**Rounds Or Lives** - Choose Rounds or Lives.
+
+**Rounds Or Lives** - Choose Rounds or Lives.<br/>
 **Rounds**<br/>
 If rounds is selected, players would have the option to choose between 1,3 and 5 rounds. The person who wins the most rounds win. After each round, players is teleported back to spawn and need to wait 5 seconds for the second round to begin. 
 **Lives**<br/>
