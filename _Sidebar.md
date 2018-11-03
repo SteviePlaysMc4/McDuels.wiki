@@ -6,6 +6,7 @@
 * [Configuration](https://github.com/SteviePlaysMc4/McDuels/wiki/Configuration)
 * [Languages](https://github.com/SteviePlaysMc4/McDuels/wiki/Languages)
 * [Gamemodes](https://github.com/SteviePlaysMc4/McDuels/wiki/Gamemodes)
+* [Gamemodes](https://github.com/SteviePlaysMc4/McDuels/wiki/Rewards)
 
 **Systems**
 
