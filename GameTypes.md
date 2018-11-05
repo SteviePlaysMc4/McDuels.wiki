@@ -12,4 +12,3 @@ With this gametype, players will be allowed to place and break items in the aren
 
 If both are set to false then it will ask to choose between the two gametypes.
 
-Normal And Build
