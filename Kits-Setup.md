@@ -14,11 +14,12 @@ To create kits use the command /duelkit create [Name] [Type].
 
 There are two types of kits which can be created.
 
-Normal - The normal type will be used for normal games
-Build - The build type will be used for build games.
+**Normal** - The normal type will be used for normal games
+**Build** - The build type will be used for build games.
 
 For more information on Build and Normal Types, Please have a look at GameTypes.
 
 **GUI:**
+
 The GUI item of the kit can be set using the command /duelkit setgui [Name].
 
