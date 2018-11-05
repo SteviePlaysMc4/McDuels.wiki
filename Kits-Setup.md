@@ -2,6 +2,13 @@ By default, McDuels will load with 3 kits which can be used.
 
 ![](https://github.com/SteviePlaysMc4/McDuels/blob/master/s.png)
 
+Before kits are choosen, It will ask the user weather or not to use kits, If No is selected then the user will fight off the inventory. If Yes is selected then the user will use the kit
+
+If you want to select No then set DisableKitsOpition: true<br/>
+If you want to select Yes then set DisableNoKitsOpition: true
+
+If both are set to to true the question will be asked. This Option can be find in the 
+
 Kits either be created or destoryed
 
 **Delete:**
