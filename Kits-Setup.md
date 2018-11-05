@@ -1,4 +1,4 @@
-By default, McDuels will load with 3 kits which can be used. 
+By default, McDuels will load with 4 kits which can be used. 3 normal kits and 1 build kit.
 
 ![](https://github.com/SteviePlaysMc4/McDuels/blob/master/s.png)
 
