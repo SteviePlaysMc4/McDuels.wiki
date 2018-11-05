@@ -7,7 +7,7 @@ Before kits are choosen, It will ask the user weather or not to use kits, If No 
 If you want to select No then set DisableKitsOpition: true<br/>
 If you want to select Yes then set DisableNoKitsOpition: true
 
-If both are set to to true the question will be asked. This Option can be find in the 
+If both are set to to true or false the question will be asked. This Option can be find in the Gamemodes folder.
 
 Kits either be created or destoryed
 
