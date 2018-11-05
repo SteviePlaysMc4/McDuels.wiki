@@ -12,5 +12,8 @@ There are two types of kits which can be created.
 
 Normal - The normal type will be used for normal games
 Build - The build type will be used for build games.
- 
-Build and Normal are choosen when the games are being setup. For more information on Build and Normal Types, Please have a look at GameTypes.
+
+The GUI item of the kit can be set using the command /duelkit setgui [Name].
+
+For more information on Build and Normal Types, Please have a look at GameTypes.
+
