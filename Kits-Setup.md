@@ -1,5 +1,7 @@
 By default, McDuels will load with 3 kits which users will use. 
 
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/s.png)
+
 To create kits the command /duelkit create [Name] [Type] will have to be used
 
 There are two types of kits which can be created.
