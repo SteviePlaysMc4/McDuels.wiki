@@ -1,5 +1,7 @@
 **ScoreBoard**
 
+**Scoreboards ingame cannot be edited as yet.**
+
 Additional to the scoreboards a player can have in game, This scoreboard here will only be shown when a player is not in game.
 Only use this scoreboard when you haven't got any other scoreboard plugin. Anywise errors may occur.
 
