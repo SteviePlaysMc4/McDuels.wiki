@@ -1,4 +1,4 @@
-McDuels has 8 Gamemodes. Players would be able to battle against other players using these gamemodes. Each gamemode has its own unique features.
+McDuels has 9 Gamemodes. Players would be able to battle against other players using these gamemodes. Each gamemode has its own unique features.
  
 ### Duel1v1<br/>
 **Requires 2 players**:
@@ -24,10 +24,12 @@ If a player Rounds or Lives
 **RulesGUI** - Allow/Disallow different items in a game.<br/>
 
 
-### Battle1v1
+### Battles
+Battle consist of Battle1v1, Battle2v2 and Battle3v3. The only difference between them is 1v1,2v2,3v3.
 
-### Battle2v2
+### DuelBot
+DuelBot consist of DuelBot1v1, DuelBot2v2, DuelBot3v3. The only difference between them is 1v1,2v2,3v3.
 
-### Battle3v3
+### FFA
 
 ### PartyVsParty
