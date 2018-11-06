@@ -4,7 +4,7 @@ Players will have the option to PvP against ten(10) different entities for eithe
 
 
 
-Pvp Bots requires a working version of Citizens2. Download the appropriate version of Citizens which suits your server. The premium version of Citizens is advisable to download. Please make sure all arenas and worlds are loaded properly before using Bots https://www.spigotmc.org/resources/citizens.13811/. Bots can be disable by either removing the Citizens plugin or disabling the DuelBot command in the config.yml
+PvP Bots requires a working version of Citizens2. Download the appropriate version of Citizens which suits your server. The premium version of Citizens is advisable to download. Please make sure all arenas and worlds are loaded properly before using Bots https://www.spigotmc.org/resources/citizens.13811/. Bots can be disable by either removing the Citizens plugin or disabling the DuelBot command in the config.yml
 
 ### **BotPlayer**
 
