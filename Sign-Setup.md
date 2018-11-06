@@ -4,7 +4,7 @@ Line1: [McDuels]<br/>
 Line2: Battle1v1,Battle2v2,Battle3v3, DuelBot1v1, DuelBot2v2, DuelBot3v3, Leave<br/>
 
 Optional <br/>
-Third Line: [ArenaName] (force to join an arena)
+Line3: [ArenaName] (force to join an arena)
 
 The ArenaName should match the Gamemode. If it doesn't match then the sign will not work
 
