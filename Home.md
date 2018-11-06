@@ -4,3 +4,7 @@ McDuels is a PvP based plugin which offers many unique feature. This plugin can 
 
 Please do not use PlugMan to reload McDuels. It is not supported and it will never be supported. Failure to do so will result in errors.
 
+Link to resource
+
+https://www.spigotmc.org/resources/mcduels-pvp-bots-mysql-parties-build-scoreboard.42131/
+
