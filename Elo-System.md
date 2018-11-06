@@ -1,4 +1,8 @@
-Elo was added for Each GameMode, Reason being players can now get to see how they are pvping on Different GameModes. Example if I’m good at 1v1 but not 2v2 then it tells me I need to work on 2v2.
+Elo can be looked as a point system. Players start of with a certain amount of points set in the arena.yml. If the player plays ranked games, they will loose or win elo based on the performance. 
+
+Elo is a competitive way of checking scores. So players can fight to be on the top.
+
+There are 5 types of Elo's.
 
 Elo Types: 
 - Duel1v1
