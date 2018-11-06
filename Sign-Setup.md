@@ -10,7 +10,7 @@ The ArenaName should match the Gamemode. If it doesn't match then the sign will 
 
 When you are done it should like this
 
- 2017-12-05_22.03.51.png
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/signs.png)
 
 Signs prefix can be changed in the config.yml
 
