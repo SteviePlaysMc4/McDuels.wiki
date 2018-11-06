@@ -1,3 +1,3 @@
 This is the default configuration
 
-[LINK HERE]
+https://github.com/SteviePlaysMc4/McDuels/tree/master/Configuration
