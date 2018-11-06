@@ -3,4 +3,4 @@ When setting up a game there are 2 options that can be chosen. Ranked and unRank
 **Ranked**- Elo is checked<br/>
 **UnRanked**- Elo is not checked
 
-Read more on the Elo System for more information about Elo
+Read more on the Elo System for information about Elo
