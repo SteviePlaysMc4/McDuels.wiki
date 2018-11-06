@@ -1,4 +1,4 @@
-McDuels has 5 Gamemodes. Players would be able to battle against other players using these gamemodes. Each gamemode has something own unique features.
+McDuels has 8 Gamemodes. Players would be able to battle against other players using these gamemodes. Each gamemode has its own unique features.
  
 ### Duel1v1<br/>
 **Requires 2 players**:
