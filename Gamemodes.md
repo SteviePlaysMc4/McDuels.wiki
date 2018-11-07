@@ -18,7 +18,7 @@ There are seven settings which a player can set.
 
 4) **GameType** - Players will have to choose between Build or Normal(For more information go to the GameType page)<br/>
 
-5) **Ranked & UnRanked ** - Players will have to choose between Ranked & UnRanked(For more information go the Ranked & UnRanked game)<br/>
+5) **Ranked & UnRanked** - Players will have to choose between Ranked & UnRanked(For more information go the Ranked & UnRanked game)<br/>
 
 6) **RulesGUI** - Allow/Disallow certain items in a game.<br/>
 
