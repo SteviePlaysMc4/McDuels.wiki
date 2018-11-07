@@ -1,14 +1,14 @@
-McDuels has 9 Gamemodes. Players would be able to battle against other players using these gamemodes. Each gamemode has its own unique features.
+McDuels has 9 Gamemodes. Players would be able to battle against other players using these gamemodes. Each gamemode has its own unique features. Each gamemode has its own settings file that can be edited.
  
 ### Duel1v1<br/>
 **Requires 2 players**:
 
 In a Duel1v1 game, Two(2) players will battle against each other. For this gamemode a player must send a duel request to another player by either Shift + RightClick a player or with the command /duel [Player] {Arena}. The Shift + RightClick feature can be disabled in the settings. If the opponent has /duel toggle on, then he/she would be able to receive requests. The other player will then have to use /duel accept to accept the request. 
 
-With this gamemode, the player who creates the game would have the option to set their own game settings for the game.
+With this gamemode, the player who creates the game will have the to set the game settings.
 
 
-There are four settings which can a player can set.
+There are seven settings which a player can set.
 
 1) **Kits** - Weather or not there kits should be used
 
@@ -16,7 +16,13 @@ There are four settings which can a player can set.
 
 3) **Bets** - Bet for items,money or exp<br/>
 
-4) **Rounds Or Lives** - Choose Rounds or Lives.
+4) **GameType** - Players will have to choose between Build or Normal(For more information go to the GameType page)<br/>
+
+5) **Ranked & UnRanked ** - Players will have to choose between Ranked & UnRanked(For more information go the Ranked & UnRanked game)<br/>
+
+6) **RulesGUI** - Allow/Disallow certain items in a game.<br/>
+
+7) **Rounds Or Lives** - Choose Rounds or Lives.
 
 **Rounds**<br/>
 If rounds is selected, players would have the option to choose between 1,3 and 5 rounds. The person who wins the most rounds win. After each round, players is teleported back to spawn and need to wait 5 seconds for the second round to begin. 
@@ -24,11 +30,23 @@ If rounds is selected, players would have the option to choose between 1,3 and 5
 **Lives**<br/>
 If a player Rounds or Lives
 
-5) **RulesGUI** - Allow/Disallow different items in a game.<br/>
+Players might have to select the arena depending how it is set in the settings file.
 
+After these these are selected, the request will be sent. The player will have a certain amount of time to accept the request depending on how much time you have set in the settings.
 
 ### Battles
 Battle consist of Battle1v1, Battle2v2 and Battle3v3. The only difference between them is 1v1,2v2,3v3.
+
+Battles is a queue game which requires players to join a queue. Players can use /battle join [type] to join a game. When this GUI is opened, players can either choose to create their game with the diamond sword in the last slot or they can join other games that are currently in a queue. If the player decides to join a game, they will either be teleported to the lobby depending on the settings or wait until the game is full. If a player decides to create a game, they will have to set the game settings. 
+
+There are five settings which a player can set.
+
+1) Kits
+2) GameType
+3) Ranked and UnRanked
+4) 
+
+
 
 ### DuelBot
 DuelBot consist of DuelBot1v1, DuelBot2v2, DuelBot3v3. The only difference between them is 1v1,2v2,3v3.
