@@ -3,7 +3,7 @@ McDuels has 9 Gamemodes. Players would be able to battle against other players u
 ### Duel1v1<br/>
 **Requires 2 players**:
 
-In a Duel1v1 game, Two(2) players will battle against each other. For this gamemode a player must send a duel request to another player with the command /duel fight <Player> [Arena]. If the opponent has /duel toggle on, then he/she would be able to receive requests. The other player will then have to use /duel accept to accept the request. 
+In a Duel1v1 game, Two(2) players will battle against each other. For this gamemode a player must send a duel request to another player with the command /duel [Player] {Arena}. If the opponent has /duel toggle on, then he/she would be able to receive requests. The other player will then have to use /duel accept to accept the request. 
 
 With this gamemode, the player who creates the game would have the option to set their own game settings for the game.
 
