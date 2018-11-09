@@ -1,16 +1,16 @@
 **Info**
 * [Home](https://github.com/SteviePlaysMc4/McDuels/wiki)
-* [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/wiki)
+* [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki)
 * [PvP Bots](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
 * [Database Management](https://github.com/SteviePlaysMc4/McDuels/wiki/Database-Management)
 * [Configuration](https://github.com/SteviePlaysMc4/McDuels/wiki/Configuration)
 * [Languages](https://github.com/SteviePlaysMc4/McDuels/wiki/Languages)
-* [Gamemodes](https://github.com/SteviePlaysMc4/McDuels/wiki/wiki)
+* [Gamemodes](https://github.com/SteviePlaysMc4/McDuels/wiki)
 * [GameTypes](https://github.com/SteviePlaysMc4/McDuels/wiki/GameTypes)
 * [Ranked & UnRanked](https://github.com/SteviePlaysMc4/McDuels/wiki/Ranked&UnRanked)
 * [Rewards](https://github.com/SteviePlaysMc4/McDuels/wiki/wiki)
-* [Statistics](https://github.com/SteviePlaysMc4/McDuels/wiki/wiki)
-* [Spectators](https://github.com/SteviePlaysMc4/McDuels/wiki/wiki)
+* [Statistics](https://github.com/SteviePlaysMc4/McDuels/wiki)
+* [Spectators](https://github.com/SteviePlaysMc4/McDuels/wiki)
 
 **Systems**
 
@@ -28,7 +28,7 @@
 
 **Hooks**
 
-* [Plugin Hooks](https://github.com/SteviePlaysMc4/McDuels/wiki/wiki)
+* [Plugin Hooks](https://github.com/SteviePlaysMc4/McDuels/wiki)
 
 **API**
 
