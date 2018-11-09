@@ -1,6 +1,6 @@
 **Info**
 * [Home](https://github.com/SteviePlaysMc4/McDuels/wiki)
-* [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/Commands-And-Permissions)
+* [Commands And Permissions](https://github.com/SteviePlaysMc4/McDuels/wiki/wiki)
 * [PvP Bots](https://github.com/SteviePlaysMc4/McDuels/wiki/Bots)
 * [Database Management](https://github.com/SteviePlaysMc4/McDuels/wiki/Database-Management)
 * [Configuration](https://github.com/SteviePlaysMc4/McDuels/wiki/Configuration)
