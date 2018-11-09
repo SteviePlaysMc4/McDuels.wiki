@@ -2,7 +2,7 @@ Database stores information on players, parties and server.
 
 There are two storage types MySQL and SQLite
 
-Database can be set in the config.yml
+StorageType can be set in the config.yml
 
 **MySQL:**
 
