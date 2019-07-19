@@ -1,0 +1,1 @@
+A player can spectate other games and players once they have the respective permission. Players would be invisible and wont be able to take or give damage. In the gamemode settings your are spectating, block break, block place, fly, and commands can be edited. By default these are set to false expect fly.
