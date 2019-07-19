@@ -9,6 +9,9 @@
     <th class="tg-yw4l"><b>Description</b></th>
   </tr>
   <tr>
+    <td class="tg-yw4l">Duel command</td>
+  </tr>
+  <tr>
     <td class="tg-yw4l">/duel</td>
     <td class="tg-yw4l">none</td>
     <td class="tg-yw4l">Display the Help Page</td>
