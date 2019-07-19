@@ -1,7 +1,7 @@
 An arena is one of the first things which needs to be created before dueling. Without an arena a player would not be able to duel.
 
 **NOTE**<br/>
-An arena can only be used per game.
+Only one arena can only be used per game.
 
 This is a list of arenas which can be created for the specific gamemodes
 
