@@ -8,7 +8,7 @@
 * [Gamemodes](https://github.com/SteviePlaysMc4/McDuels/wiki/Gamemodes)
 * [GameTypes](https://github.com/SteviePlaysMc4/McDuels/wiki/GameTypes)
 * [Ranked & UnRanked](https://github.com/SteviePlaysMc4/McDuels/wiki/Ranked&UnRanked)
-* [Rewards](https://github.com/SteviePlaysMc4/McDuels/wiki/wiki)
+* [Rewards](https://github.com/SteviePlaysMc4/McDuels/wiki/Rewards)
 * [Statistics](https://github.com/SteviePlaysMc4/McDuels/wiki/Statistics)
 * [Spectators](https://github.com/SteviePlaysMc4/McDuels/wiki)
 
