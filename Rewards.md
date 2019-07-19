@@ -1,1 +1,1 @@
-n
+At the end of a game all the players are given rewards both losers and winners. A command is ran to give players rewards. This can be edited in the BattleRewards.yml.
