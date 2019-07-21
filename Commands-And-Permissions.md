@@ -369,67 +369,67 @@
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/spectate arena [arena]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/spectate player [player]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/spectate party [party]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/spectate leave</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/ranked</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/unranked</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/leave</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/language</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Display the Help Page</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Display the Help Page</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Display the Help Page</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Display the Help Page</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Display the Help Page</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/language [player]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
