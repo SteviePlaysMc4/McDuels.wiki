@@ -9,6 +9,36 @@
     <th class="tg-yw4l"><b>Description</b></th>
   </tr>
   <tr>
+    <td class="tg-yw4l">/mcduels info</td>
+    <td class="tg-yw4l">none</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/mcduels lang</td>
+    <td class="tg-yw4l">none</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/mcduels reload</td>
+    <td class="tg-yw4l">none</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/mcduels hooks</td>
+    <td class="tg-yw4l">none</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/mcduels signs clear</td>
+    <td class="tg-yw4l">none</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/mcduels items bypass</td>
+    <td class="tg-yw4l">none</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
     <td class="tg-yw4l">/duel</td>
     <td class="tg-yw4l">none</td>
     <td class="tg-yw4l">Display the Help Page</td>
@@ -414,6 +444,11 @@
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
     <td class="tg-yw4l">/leave</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
@@ -434,12 +469,27 @@
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/ffa join</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/ffa leave</td>
+    <td class="tg-yw4l">duel.party</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/elo</td>
+    <td class="tg-yw4l">duel.party</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/elo [player]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
