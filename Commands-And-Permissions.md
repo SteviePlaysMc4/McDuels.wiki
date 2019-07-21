@@ -149,11 +149,6 @@
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">/duelparty player [player] [arena]</td>
-    <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Display the Help Page</td>
-  </tr>
-  <tr>
     <td class="tg-yw4l">/duelparty accept</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
