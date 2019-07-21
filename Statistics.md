@@ -1,1 +1,1 @@
-In every gamemode kills, deaths, lost and wons will be checked. This stats will be stored in the database. To check statistics use /duel stats {player} 
+In every gamemode kills, deaths, lost and wons will be checked. It can be disabled for DuelBot gamemodes in the DuelBot settings. This stats will be stored in the database. To check statistics use /duel stats {player} 
