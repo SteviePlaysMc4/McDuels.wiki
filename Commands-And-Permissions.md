@@ -39,9 +39,9 @@
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">/duel</td>
-    <td class="tg-yw4l">none</td>
-    <td class="tg-yw4l">Display the Help Page</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
   </tr>
   <tr>
     <td class="tg-yw4l">/duel [name] {Arena}</td>
