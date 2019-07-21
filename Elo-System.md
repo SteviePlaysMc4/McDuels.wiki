@@ -12,3 +12,5 @@ Elo Types:
 - Global
 
 The Global Elo will be Check after each Game.
+
+Players Elo can be changed by using the /elo reset or the /elo set command. Check out the Commands and Permission page
