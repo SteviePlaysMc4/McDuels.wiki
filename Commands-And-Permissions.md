@@ -234,137 +234,137 @@
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/duelbot join 1v1</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/duelbot join 2v2</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/duelbot join 3v3</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/duelbot leave</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/battle</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/battle join 1v1</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/battle join 2v2</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/battle join 3v3</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/battle leave</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/arena create [arena] [type]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena delete [arena]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena add [arena] [type]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena remove [arena] [type]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena setspawn [arena] 1-10:spectate</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena setspawn [arena] lobby</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena setspawn end</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena enable [arena] {spectate}</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena disable [arena] {spectate}</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena teleport [arena] 1:2:Spectate:Lobby</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena teleport end</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena schematic [arena]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena info [arena]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena stop [arena]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena stopall</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Display the Help Page</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Dog</td>
-    <td class="tg-yw4l">duel.party</td>
-    <td class="tg-yw4l">Display the Help Page</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/arena list</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
