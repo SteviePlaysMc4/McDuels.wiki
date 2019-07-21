@@ -499,12 +499,22 @@
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/elo reset [type]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">/elo reset [type] [player]</td>
+    <td class="tg-yw4l">duel.party</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/elo reset all</td>
+    <td class="tg-yw4l">duel.party</td>
+    <td class="tg-yw4l">Display the Help Page</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">/elo set [player] [type] [amount]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
