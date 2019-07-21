@@ -489,6 +489,11 @@
     <td class="tg-yw4l">Display the Help Page</td>
   </tr>
   <tr>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
     <td class="tg-yw4l">/elo [player]</td>
     <td class="tg-yw4l">duel.party</td>
     <td class="tg-yw4l">Display the Help Page</td>
