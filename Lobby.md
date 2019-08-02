@@ -1,1 +1,1 @@
-d
+Lobby's are used when players are in a queue. If the lobby spawn is set a player will be teleported to the lobby and his/her items will be cleared. In the lobby, the player will not be able to use commands expect /leave. By default this is disabled. 
