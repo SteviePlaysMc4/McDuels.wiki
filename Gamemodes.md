@@ -40,18 +40,47 @@ Battle consist of Battle1v1, Battle2v2 and Battle3v3. The only difference betwee
 
 Battles is a queue game which requires players to join a queue. Players can use /battle join [type] to join a game. When this GUI is opened, players can either choose to create their game with the diamond sword in the last slot or they can join other games that are currently in a queue. If the player decides to join a game, they will either be teleported to the lobby depending on the settings or wait until the game is full. If a player decides to create a game, they will have to set the game settings. 
 
+If a player disabled PlayerCreateGame in the arena.yml then the player will not have to create their game with the diamond sword. The players will join a queue and wait for other players to join
+
 There are five settings which a player can set.
 
 1) Kits
 2) GameType
 3) Ranked and UnRanked
-4) 
 
 
 
 ### DuelBot
 DuelBot consist of DuelBot1v1, DuelBot2v2, DuelBot3v3. The only difference between them is 1v1,2v2,3v3.
 
+For this gamemode there will not be any ranked or unranked games.
+
+The same rules that were applied for Battles can be applied for DuelBot. The only difference is that a BotLevel has to be selected when joining or creating a game. 
+
+
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/botlevel.png)
+
+
 ### FFA
 
+For this gamemode, each player will be fighting for themselves. The same rules that were applied for Battle can be applied for DuelBots. There will be no ranked and unranked games which this gamemode. 
+
+A maximum and minimum amount of players can be set for a game. By the default the maximum is 8 and minimum is 3. If the game has 3 players the game countdown will start. In that time other players would be able to join the game.
+
+
 ### PartyVsParty
+
+
+Players will have to be in a party to use this gamemode. For this gamemode, the GameTypes are different. There are 3 gametypes
+
+
+TeamKills: A team must reach a certain of kills to win the game(Team Kills can be set in PartyVsPartySettings)
+LastManStanding: The man standing team wins
+UnlimitedKills: A timer will be running. At the end of timer the team with the most kills wins.(Timer can be set in PartyVsPartySettings)
+
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/partyvspartygametype.png)
+
+
+
+
+The player creating the game will have to select the kit name.
