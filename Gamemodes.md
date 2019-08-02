@@ -3,7 +3,7 @@ McDuels has 9 Gamemodes. Players would be able to battle against other players u
 ### Duel1v1<br/>
 **Requires 2 players**:
 
-![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Spigot2.png) ![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Spigot2.png)![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Spigot2.png)![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Spigot2.png)
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Duel1v1%20i.png) ![](https://github.com/SteviePlaysMc4/McDuels/blob/master/RulesGUI.png)![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Request.png)![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Betting.png)
 In a Duel1v1 game, Two(2) players will battle against each other. For this gamemode a player must send a duel request to another player by either Shift + RightClick a player or with the command /duel [Player] {Arena}. The Shift + RightClick feature can be disabled in the settings. If the opponent has /duel toggle on, then he/she would be able to receive requests. The other player will then have to use /duel accept to accept the request. 
 
 With this gamemode, the player who creates the game will have the to set the game settings.
