@@ -40,11 +40,11 @@ Set Spectate spawn<br/>
 Set End spawn<br/>
 /arena setspawn end
 
-Use /arena create [ArenaName] [Type] [Sumo] to create sumo arenas
+**Use /arena create [ArenaName] [Type] [Sumo] to create sumo arenas**
 
-Two Sumo arenas has been created by default. To load these arena's do /arena load SumoSmall or /Arena load SumoBig Case Sensitive.
+**Two Sumo arenas has been created by default. To load these arena's do /arena load SumoSmall or /Arena load SumoBig Case Sensitive.**
 
-The endspawn is the location where the players would be teleported to after a game. 
+**The endspawn is the location where the players would be teleported to after a game. **
 
 **FFA NOTE**<br/>
 For FFA, more spawns may be required. Depends on the FFA max players set in the FFASettings file, this will determine the amount of spawns needed.(Default players need is 8 and 4 players is needed to start, Min players is 2 and Max players is 10)
