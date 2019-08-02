@@ -1,6 +1,6 @@
 By default, McDuels will load with 4 kits which can be used. 3 normal kits and 1 build kit.
 
-![](https://github.com/SteviePlaysMc4/McDuels/blob/master/s.png)
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/DuelKits.png)
 
 Before kits are choosen, It will ask the user weather or not to use kits, If No is selected then the user will fight off the inventory. If Yes is selected then the user will use the kit
 
