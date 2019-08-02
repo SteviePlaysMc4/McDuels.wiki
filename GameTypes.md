@@ -3,18 +3,22 @@ There are Five GameTypes. Normal, Build, Combo, Sumo and Soup.
 ![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Spigot1.png)
 
 **Normal**
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/NormalFight.png)
 
 This is a normal PvP game. Schematic is not required. This type can be disable by setting EnableNormalMode: false in gamemode folder.
 
 **Build**
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/BuildFight.png)
 
 With this gametype, players will be allowed to place and break items in the arena. A Schematic is required for the arena that is using the build type. This type can be disable by setting EnableBuildMode: false in gamemode folder.
 
 **Combo**
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/ComboFight.png)
 
 Players hits will take more damage with gamemode. Hit damage will be increased. Schematic is not required. This type can be disable by setting EnableComboMode: false in gamemode folder.
 
 **Soup**
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/SoupFight.png)
 
 Players will be able to use soup to health themselves. Schematic is not required. This type can be disable by setting EnableSoupMode: false in gamemode folder.
 
