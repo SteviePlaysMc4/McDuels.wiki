@@ -26,7 +26,7 @@ Global(Supports all Types)<br/>
 **Steps in making an arena**
 
 Create arena:<br/>
-/arena create [ArenaName] [Type]
+/arena create [ArenaName] [Type] {Sumo}
 
 Set spawn 1:<br/>
 /arena setspawn [ArenaName] 1
@@ -39,6 +39,8 @@ Set Spectate spawn<br/>
 
 Set End spawn<br/>
 /arena setspawn end
+
+Use /arena create [ArenaName] [Type] [Sumo] to create sumo arenas
 
 The endspawn is the location where the players would be teleported to after a game. 
 
