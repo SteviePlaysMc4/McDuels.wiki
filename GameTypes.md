@@ -1,6 +1,6 @@
 There are Five GameTypes. Normal, Build, Combo, Sumo and Soup.
 
-
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/Spigot1.png)
 
 **Normal**
 
