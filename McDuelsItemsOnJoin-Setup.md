@@ -1,6 +1,6 @@
 McDuelsItemsOnJoin Allow's players to use items in their hotbar instead of having to use commands to join this different gamemode. Your hotbar can hold up to 9 items do therefore, 9 unique items can be created. To edit the hotbar, check out the items.yml under McDuelsItemsOnJoin. The name, material, materialamount ,slotnumber and command be set for the item.
 
-![](https://github.com/SteviePlaysMc4/McDuels/blob/master/McDuelsItems.png)
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/McDuelsItemsOnJoin.png)
 
 The picture below is an example of how the hotbar will look like when McDuelsItemsOnJoin is enabled. 
 
