@@ -16,9 +16,9 @@ There are seven settings which a player can set.
 
 3) **Bets** - Bet for items,money or exp<br/>
 
-4) **GameType** - Players will have to choose between Build or Normal(For more information go to the GameType page)<br/>
+4) **GameType** - Players will have to choose between 5 gametypes(Fore more information go to GameTypes page)<br/>
 
-5) **Ranked & UnRanked** - Players will have to choose between Ranked & UnRanked(For more information go the Ranked & UnRanked game)<br/>
+5) **Ranked & UnRanked** - Players will have to choose between Ranked & UnRanked(For more information go to Ranked & UnRanked game page)<br/>
 
 6) **RulesGUI** - Allow/Disallow certain items in a game.<br/>
 
