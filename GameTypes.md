@@ -23,7 +23,7 @@ Players will be able to use soup to health themselves. Schematic is not required
 
 When a player is hit of a surface and falls into water or lava the opposite player(s) win. Schematic is not required for this gametype. This type can be disable by setting EnableSumoMode: false in gamemode folder.
 
-To create a Sumo arena use /arena create <arena> <type> sumo
+To create a Sumo arena use /arena create [arena] [type] sumo
 
 Two Sumo arenas has been created by default. To load these arena's do /arena load SumoSmall or /Arena load SumoBig Case Sensitive.
 
