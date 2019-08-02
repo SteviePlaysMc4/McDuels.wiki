@@ -42,6 +42,8 @@ Set End spawn<br/>
 
 Use /arena create [ArenaName] [Type] [Sumo] to create sumo arenas
 
+Two Sumo arenas has been created by default. To load these arena's do /arena load SumoSmall or /Arena load SumoBig Case Sensitive.
+
 The endspawn is the location where the players would be teleported to after a game. 
 
 **FFA NOTE**<br/>
@@ -57,3 +59,5 @@ For FFA, more spawns may be required. Depends on the FFA max players set in the 
 4. Now Type /Arena schematic [ArenaName]<br/>
 
 Once a schematic is found for the arena, After each game the map will be reset to the schematic which was saved.
+
+Use /arena load [ArenaName] to load arenas
