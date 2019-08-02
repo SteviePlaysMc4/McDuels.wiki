@@ -20,6 +20,7 @@ Players will be able to use soup to health themselves. Schematic is not required
 
 
 **Sumo**
+![](https://github.com/SteviePlaysMc4/McDuels/blob/master/2019-08-02_12.32.20.png)
 
 When a player is hit of a surface and falls into water or lava the opposite player(s) win. Schematic is not required for this gametype. This type can be disable by setting EnableSumoMode: false in gamemode folder.
 
